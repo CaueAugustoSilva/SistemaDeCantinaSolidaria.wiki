@@ -17,7 +17,7 @@
 * [Documentação Técnica (Requisitos e Arquitetura)](#)
 * [Especificação dos Requisitos](#)
 * [Matriz de Rastreabilidade](#)
-* [Quadro Kanban de Tarefas (GitHub Projects)](#https://github.com/users/CaueAugustoSilva/projects/1)
+* [Quadro Kanban](https://github.com/users/CaueAugustoSilva/projects/1)
 
 *(Nota: Substitua os símbolos `#` nos parênteses acima pelos links reais dos documentos do seu projeto).*
 
