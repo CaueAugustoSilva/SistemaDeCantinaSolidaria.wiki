@@ -11,7 +11,7 @@
 | **Release 1** | Sprint R1 | 2 semanas | **M1 (Contas e Perfis):** Login; perfis básicos de comprador, vendedor e administrador.<br>**M2 (Vitrine):** Cadastro e edição de produtos (preço, foto opcional, disponível/esgotado); oferta por data; exibição da vitrine pública. |
 | **Release 2** | Sprint 1R2 | 1 semana | **M3 (Pedidos):** Realização de pedidos de um único vendedor contendo vários itens; escolha de data de retirada; cálculo do total. |
 | **Release 2** | Sprint 2R2 | 1 semana | **M4 (Atendimento):** Listagem de pedidos para o vendedor; ações de aceitar/recusar, marcar como pronto e entregue.<br> *Tratamento de defeitos iniciais da R1.* |
-| **Release 3** | Sprint 1R3 | 1 semana | **M5 (Pagamentos):** Registro manual de venda concluída vinculada ao pedido entregue e situação de pagamento[cite: 6].<br>**M6, M7 e M8:** Consulta básica de histórico pelo comprador, resumo simples de pedidos para o vendedor e acesso administrativo com regras estáticas. |
+| **Release 3** | Sprint 1R3 | 1 semana | **M5 (Pagamentos):** Registro manual de venda concluída vinculada ao pedido entregue e situação de pagamento.<br>**M6, M7 e M8:** Consulta básica de histórico pelo comprador, resumo simples de pedidos para o vendedor e acesso administrativo com regras estáticas. |
 
 ## 3. Links Importantes
 * [Documentação Técnica (Requisitos e Arquitetura)](#)
