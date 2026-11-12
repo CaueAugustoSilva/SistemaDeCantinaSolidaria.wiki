@@ -22,6 +22,6 @@
 *(Nota: Substitua os símbolos `#` nos parênteses acima pelos links reais dos documentos do seu projeto).*
 
 ## 4. Equipe
-* **Cauê Augusto ** - *Desenvolvedor Full-Stack / Scrum Master*
+* **Cauê Augusto** - *Desenvolvedor Full-Stack / Scrum Master*
 * **Marcelo Oliveira** - *Papel: Desenvolvedor Full-Stack*
 * **Gabriel Pires** - *Papel: Desenvolvedor Full-Stack*
