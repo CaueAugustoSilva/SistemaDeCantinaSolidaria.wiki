@@ -23,5 +23,5 @@
 
 ## 4. Equipe
 * **Cauê Augusto** - *Desenvolvedor Full-Stack / Scrum Master*
-* **Marcelo Oliveira** - *Papel: Desenvolvedor Full-Stack*
-* **Gabriel Pires** - *Papel: Desenvolvedor Full-Stack*
+* **Marcelo Oliveira** - *Desenvolvedor Full-Stack*
+* **Gabriel Pires** - *Desenvolvedor Full-Stack*
