@@ -25,7 +25,6 @@ Todas as sprints devem atender aos Requisitos Não Funcionais da documentação 
 - [Documentação Técnica (Requisitos, Arquitetura C4, Diagrama de Classes e Modelo Lógico)](#)
 - [Especificação dos Requisitos e Matriz de Rastreabilidade](#)
 
-*(Nota: Após subir o arquivo `Documentacao_Tecnica_Cantina_Solidaria_IFRJ.md` no repositório, substitua os símbolos `#` acima pelo link direto do arquivo no GitHub).*
 
 ## 4. Equipe
 - **Cauê Augusto** (`@CaueAugustoSilva`) - *Desenvolvedor Full-Stack / Scrum Master*
