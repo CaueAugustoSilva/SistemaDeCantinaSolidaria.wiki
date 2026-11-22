@@ -23,7 +23,7 @@ Todas as sprints devem atender aos Requisitos Não Funcionais da documentação 
 - [Repositório Oficial (Código-fonte e Issues)](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria)
 - [Quadro Kanban (GitHub Projects)](https://github.com/users/CaueAugustoSilva/projects/1)
 - [Documentação Técnica (Requisitos, Arquitetura C4, Diagrama de Classes e Modelo Lógico)](#)
-- [Especificação dos Requisitos e Matriz de Rastreabilidade](#)
+- [Especificação dos Requisitos e Matriz de Rastreabilidade](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria/blob/main/docs/Especifica%C3%A7%C3%A3o_de_Requisitos.md)
 
 
 ## 4. Equipe
