@@ -2,12 +2,27 @@
 
 Sistema Web/App responsivo (*mobile-first*) desenvolvido pela **Equipe Cão** (Marcelo Oliveira, Cauê Augusto e Gabriel Pires) para divulgação de oferta, encomendas para retirada presencial e gestão comercial da Cantina Solidária do **IFRJ – Campus Niterói**.
 
-## Links Rápidos
+---
+
+## Links Rápidos do Projeto
+
 * [Documentação Técnica Completa](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria/blob/main/docs/Documentacao_Tecnica_Cantina_Solidaria_IFRJ.md)
 * [Especificação de Requisitos (v1.1)](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria/blob/main/docs/Especificacao_de_Requisitos.md)
-* [Quadros Kanban das Sprints (Projects)](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria/projects)
+* [Quadros Kanban das Sprints (GitHub Projects)](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria/projects)
+* [Scripts do Banco de Dados (`database/`)](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria/tree/main/database)
 
-## Status das Sprints do MVP (100% Concluído)
+---
+
+## Navegação da Wiki
+
+* [[Arquitetura-e-Banco-de-Dados]]
+* [[Guia-de-Execucao-Local]]
+* [[Contrato-da-API-REST]]
+* [[Padroes-de-UI-UX-e-Identidade-IFRJ]]
+
+---
+
+## Status de Desenvolvimento do MVP (100% Concluído)
 
 | Sprint | Módulos | Entregas Realizadas | Requisitos Cobertos | Status |
 | :--- | :--- | :--- | :--- | :--- |
