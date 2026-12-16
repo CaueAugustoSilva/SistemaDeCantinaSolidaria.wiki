@@ -11,9 +11,9 @@ Esta Wiki complementa os artefatos principais do repositório sem duplicá-los:
 
 ## Páginas desta Wiki
 
-* [[Contrato-da-API-REST]] — Rotas FastAPI, permissões JWT e regras de negócio aplicadas em cada endpoint.
-* [[Padroes-de-UI-UX-e-Identidade-IFRJ]] — Paleta institucional, tokens Tailwind CSS v4 e critérios de acessibilidade.
-* [[Decisoes-de-Implementacao]] — Escolhas técnicas de código, segurança de sessão e fluxo de versionamento.
+* [[Contrato da API REST]] — Rotas FastAPI, permissões JWT e regras de negócio aplicadas em cada endpoint.
+* [[Padrões de UI UX]] — Paleta institucional, tokens Tailwind CSS v4 e critérios de acessibilidade.
+* [[Decisões de Implementação]] — Escolhas técnicas de código, segurança de sessão e fluxo de versionamento.
 
 ---
 
