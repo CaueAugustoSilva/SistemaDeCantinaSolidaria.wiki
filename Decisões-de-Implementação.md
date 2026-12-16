@@ -7,7 +7,7 @@ Registro das soluções práticas adotadas durante o desenvolvimento do código 
 ## 1. Front-end Desacoplado do SDK do Supabase
 
 * **Decisão:** O front-end React **não** importa o SDK do Supabase nem armazena chaves de API do banco; toda comunicação ocorre exclusivamente via API REST FastAPI (`src/frontend/src/services/api.js`).
-* **Motivo:** Centraliza as regras de negócio (`RN01`–`RN12`) no back-end, impede exposição acidental de chaves privilegiadas no navegador e mantém a separação limpa da arquitetura MVC.
+* **Motivo:** Centraliza as regras de negócio no back-end, impede exposição acidental de chaves privilegiadas no navegador e mantém a separação limpa da arquitetura MVC.
 
 ---
 
@@ -28,11 +28,11 @@ Registro das soluções práticas adotadas durante o desenvolvimento do código 
 ## 4. Carregamento em Lote na Vitrine e Catálogo (`RNF03`)
 
 * **Decisão:** Em `GET /produtos` e `GET /vitrine`, buscar todas as ofertas de `ofertas_data` e perfis de `perfis_vendedor` / `usuarios` em consultas em lote (`in_(...)`) e agrupar em memória por dicionário, em vez de consultar o banco dentro de loops.
-* **Motivo:** Elimina o problema de *N+1 queries* via HTTP/PostgREST e mantém o tempo de resposta da vitrine bem abaixo do limite de 2 segundos estabelecido no `RNF03`.
+* **Motivo:** Elimina o problema de *N+1 queries* via HTTP/PostgREST e mantém o tempo de resposta da vitrine bem rápido.
 
 ---
 
 ## 5. Camada de Serviços (`Service Layer`) para Regras Críticas
 
 * **Decisão:** Concentrar validações transversais e máquinas de estado em `src/backend/app/services/` (como `auth_service.py` e serviços de pedidos/vendas), mantendo os arquivos em `controllers/` focados no tratamento HTTP.
-* **Motivo:** Facilita a manutenção e garante que regras como o bloqueio de autocompra (`RN12`), transições válidas de pedido (`RN08`) e consolidação única de venda (`RN04`) sejam aplicadas de forma uniforme.
+* **Motivo:** Facilita a manutenção e garante que regras como o bloqueio de autocompra, transições válidas de pedido e consolidação única de venda sejam aplicadas de forma uniforme.
