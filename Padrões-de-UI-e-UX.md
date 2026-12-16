@@ -34,7 +34,7 @@ Para evitar repetição de classes e estilos inline nos componentes React, utili
 
 ---
 
-## 3. Responsividade Mobile-First e Acessibilidade (`RNF01` e `RNF08`)
+## 3. Responsividade Mobile-First e Acessibilidade 
 
 * **Layout adaptável a partir de `360px`:** Coluna centralizada (`max-w-3xl mx-auto`) sem rolagem horizontal em smartphones e com boa legibilidade em desktop.
 * **Navegação para Papel Duplo (`RN12`):** Usuários com `papel === 'ambos'` recebem uma barra de navegação inferior fixa no mobile para alternar entre **Vitrine do Campus** e **Painel Vendedor**.
