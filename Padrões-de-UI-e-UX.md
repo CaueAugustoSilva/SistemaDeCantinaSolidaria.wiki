@@ -1,6 +1,6 @@
 # Padrões de UI/UX e Identidade Visual IFRJ
 
-Diretrizes visuais e de interação aplicadas em todas as telas do front-end (`src/frontend/src/`), garantindo coerência institucional, responsividade *mobile-first* (`RNF01`) e acessibilidade (`RNF08`).
+Diretrizes visuais e de interação aplicadas em todas as telas do front-end (`src/frontend/src/`), garantindo coerência institucional, responsividade *mobile-first* e acessibilidade.
 
 ---
 
