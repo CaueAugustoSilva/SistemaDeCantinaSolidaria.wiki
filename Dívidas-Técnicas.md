@@ -31,9 +31,3 @@ Esta página documenta, classifica e acompanha as dívidas técnicas identificad
 | **DT-07** | Duplicação residual de classes utilitárias Tailwind CSS v4 em formulários de autenticação e perfil do vendedor após o redesign institucional IFRJ. | Código | Não Intencional | Concluída | [Componentização UI IFRJ](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria/issues/53) |
 
 ---
-
-## Estratégia de Priorização e Pagamento
-
-1. **Curto Prazo (Estabilidade e Qualidade Interna):** Quitar **DT-01** (testes dos fluxos críticos), **DT-04** (migrations e RLS versionados) e finalizar **DT-08** (componentização UI IFRJ).
-2. **Médio Prazo (Manutenibilidade e Auditoria):** Refatorar **DT-03** (camada de serviços/repositórios), implementar **DT-05** (histórico de status de pedidos) e adotar **DT-06** (gerenciamento de cache no frontend).
-3. **Longo Prazo (Escalabilidade):** Evoluir **DT-07** (otimização de imagens na vitrine) e **DT-02** (integração de pagamentos assíncronos).
