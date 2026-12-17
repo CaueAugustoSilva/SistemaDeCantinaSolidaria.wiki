@@ -22,13 +22,13 @@ Esta página documenta, classifica e acompanha as dívidas técnicas identificad
 
 | ID | Descrição | Tipo | Intencionalidade | Situação | Card Kanban / Issue |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **  DT-01  ** | Fluxo de pagamento dependente de confirmação manual pelo vendedor, sem arquitetura assíncrona ou webhook para conciliação automática (Pix/gateway). | Arquitetura | Intencional | Concluída | [Conciliação de Pagamentos](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria/issues/47) |
-| **  DT-02  ** | Acoplamento direto entre rotas/controllers FastAPI, regras de autorização por papel e chamadas ao cliente Supabase, sem camada dedicada de repositórios/serviços. | Código | Não Intencional | Aberta | [Camada de Serviços e Repositórios](../../issues/48) |
-| **  DT-03  ** | Ausência de scripts de migration versionados e políticas de *Row Level Security* (RLS) declarativas no repositório Git após o setup inicial no Supabase. | Banco de Dados | Intencional | Aberta | [Versionamento de Migrations e RLS](../../issues/49) |
-| **  DT-04  ** | Falta de entidade relacional dedicada (`pedido_status_historico`) para auditar transições de estado, timestamps, responsável e motivo de cancelamento dos pedidos. | Modelagem | Não Intencional | Concluída | [Modelagem de Histórico de Pedidos](../../issues/50) |
-| **  DT-05  ** | Gerenciamento de estado servidor e cache de requisições no frontend React via `useEffect`/`useState`, ocasionando chamadas redundantes entre rotas da vitrine e painéis. | Código | Não Intencional | Concluída | [Cache e Estado Assíncrono no Frontend](../../issues/51) |
-| **  DT-06  ** | Ausência de pipeline de compressão, redimensionamento e validação estrita de mídia no upload de fotos de produtos para a vitrine digital. | Arquitetura | Intencional | Aberta | [Pipeline de Otimização de Imagens](../../issues/52) |
-| **  DT-07  ** | Duplicação residual de classes utilitárias Tailwind CSS v4 em formulários de autenticação e perfil do vendedor após o redesign institucional IFRJ. | Código | Não Intencional | Concluída | [Componentização UI IFRJ](../../issues/53) |
+| **DT-01** | Fluxo de pagamento dependente de confirmação manual pelo vendedor, sem arquitetura assíncrona ou webhook para conciliação automática (Pix/gateway). | Arquitetura | Intencional | Concluída | [Conciliação de Pagamentos](https://github.com/CaueAugustoSilva/SistemaDeCantinaSolidaria/issues/47) |
+| **DT-02** | Acoplamento direto entre rotas/controllers FastAPI, regras de autorização por papel e chamadas ao cliente Supabase, sem camada dedicada de repositórios/serviços. | Código | Não Intencional | Aberta | [Camada de Serviços e Repositórios](../../issues/48) |
+| **DT-03** | Ausência de scripts de migration versionados e políticas de *Row Level Security* (RLS) declarativas no repositório Git após o setup inicial no Supabase. | Banco de Dados | Intencional | Aberta | [Versionamento de Migrations e RLS](../../issues/49) |
+| **DT-04** | Falta de entidade relacional dedicada (`pedido_status_historico`) para auditar transições de estado, timestamps, responsável e motivo de cancelamento dos pedidos. | Modelagem | Não Intencional | Concluída | [Modelagem de Histórico de Pedidos](../../issues/50) |
+| **DT-05** | Gerenciamento de estado servidor e cache de requisições no frontend React via `useEffect`/`useState`, ocasionando chamadas redundantes entre rotas da vitrine e painéis. | Código | Não Intencional | Concluída | [Cache e Estado Assíncrono no Frontend](../../issues/51) |
+| **DT-06** | Ausência de pipeline de compressão, redimensionamento e validação estrita de mídia no upload de fotos de produtos para a vitrine digital. | Arquitetura | Intencional | Aberta | [Pipeline de Otimização de Imagens](../../issues/52) |
+| **DT-07** | Duplicação residual de classes utilitárias Tailwind CSS v4 em formulários de autenticação e perfil do vendedor após o redesign institucional IFRJ. | Código | Não Intencional | Concluída | [Componentização UI IFRJ](../../issues/53) |
 
 ---
 
