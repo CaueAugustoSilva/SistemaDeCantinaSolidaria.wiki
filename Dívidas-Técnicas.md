@@ -22,14 +22,13 @@ Esta página documenta, classifica e acompanha as dívidas técnicas identificad
 
 | ID | Descrição | Tipo | Intencionalidade | Situação | Card Kanban / Issue |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DT-01** | Ausência de suíte de testes automatizados (`pytest` no backend FastAPI e `Vitest` no frontend React) para os fluxos críticos de autenticação, vitrine e pedidos. | Testes | Intencional | Aberta | [Card DT-01 — Testes Automatizados](../../issues/11) |
-| **DT-02** | Fluxo de pagamento dependente de confirmação manual pelo vendedor, sem arquitetura assíncrona ou webhook para conciliação automática (Pix/gateway). | Arquitetura | Intencional | Aberta | [Card DT-02 — Conciliação de Pagamentos](../../issues/12) |
-| **DT-03** | Acoplamento direto entre rotas/controllers FastAPI, regras de autorização por papel e chamadas ao cliente Supabase, sem camada dedicada de repositórios/serviços. | Código | Não Intencional | Aberta | [Card DT-03 — Camada de Serviços e Repositórios](../../issues/13) |
-| **DT-04** | Ausência de scripts de migration versionados e políticas de *Row Level Security* (RLS) declarativas no repositório Git após o setup inicial no Supabase. | Banco de Dados | Intencional | Aberta | [Card DT-04 — Versionamento de Migrations e RLS](../../issues/14) |
-| **DT-05** | Falta de entidade relacional dedicada (`pedido_status_historico`) para auditar transições de estado, timestamps, responsável e motivo de cancelamento dos pedidos. | Modelagem | Não Intencional | Aberta | [Card DT-05 — Modelagem de Histórico de Pedidos](../../issues/15) |
-| **DT-06** | Gerenciamento de estado servidor e cache de requisições no frontend React via `useEffect`/`useState`, ocasionando chamadas redundantes entre rotas da vitrine e painéis. | Código | Não Intencional | Aberta | [Card DT-06 — Cache e Estado Assíncrono no Frontend](../../issues/16) |
-| **DT-07** | Ausência de pipeline de compressão, redimensionamento e validação estrita de mídia no upload de fotos de produtos para a vitrine digital. | Arquitetura | Intencional | Aberta | [Card DT-07 — Pipeline de Otimização de Imagens](../../issues/17) |
-| **DT-08** | Duplicação residual de classes utilitárias Tailwind CSS v4 em formulários de autenticação e perfil do vendedor após o redesign institucional IFRJ. | Código | Não Intencional | Em Andamento | [Card DT-08 — Componentização UI IFRJ](../../issues/18) |
+| **DT-01** | Fluxo de pagamento dependente de confirmação manual pelo vendedor, sem arquitetura assíncrona ou webhook para conciliação automática (Pix/gateway). | Arquitetura | Intencional | Aberta | [Card DT-02 — Conciliação de Pagamentos](../../issues/12) |
+| **DT-02** | Acoplamento direto entre rotas/controllers FastAPI, regras de autorização por papel e chamadas ao cliente Supabase, sem camada dedicada de repositórios/serviços. | Código | Não Intencional | Aberta | [Card DT-03 — Camada de Serviços e Repositórios](../../issues/13) |
+| **DT-03** | Ausência de scripts de migration versionados e políticas de *Row Level Security* (RLS) declarativas no repositório Git após o setup inicial no Supabase. | Banco de Dados | Intencional | Aberta | [Card DT-04 — Versionamento de Migrations e RLS](../../issues/14) |
+| **DT-04** | Falta de entidade relacional dedicada (`pedido_status_historico`) para auditar transições de estado, timestamps, responsável e motivo de cancelamento dos pedidos. | Modelagem | Não Intencional | Aberta | [Card DT-05 — Modelagem de Histórico de Pedidos](../../issues/15) |
+| **DT-05** | Gerenciamento de estado servidor e cache de requisições no frontend React via `useEffect`/`useState`, ocasionando chamadas redundantes entre rotas da vitrine e painéis. | Código | Não Intencional | Aberta | [Card DT-06 — Cache e Estado Assíncrono no Frontend](../../issues/16) |
+| **DT-06** | Ausência de pipeline de compressão, redimensionamento e validação estrita de mídia no upload de fotos de produtos para a vitrine digital. | Arquitetura | Intencional | Aberta | [Card DT-07 — Pipeline de Otimização de Imagens](../../issues/17) |
+| **DT-07** | Duplicação residual de classes utilitárias Tailwind CSS v4 em formulários de autenticação e perfil do vendedor após o redesign institucional IFRJ. | Código | Não Intencional | Em Andamento | [Card DT-08 — Componentização UI IFRJ](../../issues/18) |
 
 ---
 
